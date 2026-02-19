@@ -1,1 +1,1 @@
-#2 Nouvelle branche
+#2 Nouvelle branche et nouvelles fonctionnalités 
